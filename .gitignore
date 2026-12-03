@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+# 음원과 외부에서 받은 자료(피규어 메시, 웹 클리핑)는 올리지 않는다
+odysseus_mp3/
+model/*.md
+model/assembly.glb
+model/assembly_viewer.html
+model/figure.stl
+# 팀원 이름 등 개인정보가 있는 계획 문서
+smart_orgel_plan.*
