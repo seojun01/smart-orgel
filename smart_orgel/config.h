@@ -58,9 +58,9 @@ const uint8_t  LIGHT_WAKE_ABOVE_PCT  = 18; // 이 값 초과 -> 복귀 (실측: 
 
 // 불쾌지수(DI) 단계 경계: <70 -> 1, <73 -> 2, <76 -> 3, 그 이상 -> 4
 // 시연에서 빨강까지 보이도록 낮춘 값 (일반 기준은 68 / 75 / 80)
-const float DI_STAGE2_FROM = 70.0f;
-const float DI_STAGE3_FROM = 73.0f;
-const float DI_STAGE4_FROM = 76.0f;
+const float DI_STAGE2_FROM = 73.0f;
+const float DI_STAGE3_FROM = 74.5f;
+const float DI_STAGE4_FROM = 75.5f;
 
 // RGB LED 색 (공통 캐소드: 값이 클수록 밝음). 단계 1~4 -> R,G,B (0~255)
 // 초록(좋음: 1단계) -> 파랑(중간: 2·3단계) -> 빨강(나쁨: 4단계). 바꾸려면 여기만 수정.
@@ -72,10 +72,10 @@ const uint8_t DI_COLORS[4][3] = {
 };
 
 // RGB LED 밝기: 조도 LOW% 이하면 MIN% 밝기, HIGH% 이상이면 MAX%, 그 사이는 비례. 방에 맞춰 조정
-const uint8_t LED_LIGHT_LOW_PCT  = 15;
-const uint8_t LED_LIGHT_HIGH_PCT = 45;
-const uint8_t LED_MIN_BRIGHT_PCT = 3;
-const uint8_t LED_MAX_BRIGHT_PCT = 30;  // 전체 밝기를 바꾸려면 여기
+const uint8_t LED_LIGHT_LOW_PCT  = 56;
+const uint8_t LED_LIGHT_HIGH_PCT = 80;
+const uint8_t LED_MIN_BRIGHT_PCT = 5;
+const uint8_t LED_MAX_BRIGHT_PCT = 100;  // 전체 밝기를 바꾸려면 여기
 
 // ---------- LCD ----------
 const uint8_t  LCD_ADDR_PRIMARY  = 0x27;
